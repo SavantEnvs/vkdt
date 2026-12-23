@@ -1,0 +1,9 @@
+project: savantenvs/vkdt
+target: fuzz_read-icc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_read-icc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_read-icc
+    libfuzzer: true
+    timeout: 10

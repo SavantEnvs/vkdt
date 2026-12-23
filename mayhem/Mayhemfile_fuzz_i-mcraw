@@ -1,0 +1,9 @@
+project: savantenvs/vkdt
+target: fuzz_i-mcraw
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_i-mcraw/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_i-mcraw
+    libfuzzer: true
+    timeout: 20
